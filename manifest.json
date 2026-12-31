@@ -1,0 +1,161 @@
+{
+  "id": "note_weather",
+  "name": "Note Weather",
+  "version": "1.0.0",
+  "description": "3x3 weather picture and 7-day colours",
+  "author": "Bob",
+  "icon": "puzzle",
+  "category": "utility",
+  "documentation": "README.md",
+  "min_refresh_seconds": 900,
+  "settings_schema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "title": "Enabled",
+        "default": false
+      },
+      "latitude": {
+        "type": "number",
+        "title": "Latitude",
+        "default": 55.876
+      },
+      "longitude": {
+        "type": "number",
+        "title": "Longitude",
+        "default": -4.29
+      },
+      "colour_sunny": {
+        "type": "string",
+        "title": "Colour: sunny",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "yellow"
+      },
+      "colour_partly": {
+        "type": "string",
+        "title": "Colour: partly",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "orange"
+      },
+      "colour_cloudy": {
+        "type": "string",
+        "title": "Colour: cloudy",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "white"
+      },
+      "colour_fog": {
+        "type": "string",
+        "title": "Colour: fog",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "violet"
+      },
+      "colour_rain": {
+        "type": "string",
+        "title": "Colour: rain",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "blue"
+      },
+      "colour_snow": {
+        "type": "string",
+        "title": "Colour: snow",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "green"
+      },
+      "colour_storm": {
+        "type": "string",
+        "title": "Colour: storm",
+        "enum": [
+          "red",
+          "orange",
+          "yellow",
+          "green",
+          "blue",
+          "violet",
+          "white",
+          "black"
+        ],
+        "default": "red"
+      }
+    },
+    "required": []
+  },
+  "variables": {
+    "simple": {
+      "block": {
+        "description": "block",
+        "type": "string",
+        "max_length": 60
+      },
+      "temp": {
+        "description": "temp",
+        "type": "string",
+        "max_length": 22
+      },
+      "rain_chance": {
+        "description": "rain_chance",
+        "type": "string",
+        "max_length": 22
+      },
+      "week": {
+        "description": "week",
+        "type": "string",
+        "max_length": 22
+      }
+    }
+  }
+}
